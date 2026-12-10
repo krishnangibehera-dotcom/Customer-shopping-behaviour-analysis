@@ -152,9 +152,9 @@ Customer-Shopping-Behavior-Analysis/
 
 ## Author
 
-**Bibek Nayak**
+**Krishnangi Behera**
 
-Chemical Engineering Undergraduate | NIT Rourkela | Data Analytics Enthusiast
+Integrated masters in Life Sciences | NIT Rourkela | Data Analytics Enthusiast
 
 ---
 
